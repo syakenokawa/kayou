@@ -8,6 +8,7 @@ private:
 	Deck deck;
 	Delaer dealer;
 	Player_Card player;
+	
 
 	void InitializeGame();
 	void PlayerTurn();

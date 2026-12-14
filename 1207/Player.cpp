@@ -1,7 +1,6 @@
 #include "Player.h"
 #include"Card.h"
 #include"Config_Card.h"
-
 #include<iostream>
 #include<utility>
 void Player_Card::AddCard(std::unique_ptr<Card> card)
@@ -26,10 +25,12 @@ void Player_Card::DisplayCards() const
 	std::cout << "‡Œv“_”: " << GetTotalPoint() << std::endl;
 }
 
+
 int Player_Card::GetTotalPoint() const
 {
 	int total = 0;
 	int aceCount = 0;
+	int tip = 20;
 	for (const auto& card : hands)
 	{
 		total += card->GetPoint();

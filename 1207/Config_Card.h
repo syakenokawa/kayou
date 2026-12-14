@@ -4,6 +4,10 @@
 
 namespace Config_Card
 {
+	//チップ設定
+	constexpr int tpi = 20;
+
+
 	//カードの設定
 
 	constexpr int ACE_RANK = 1;
