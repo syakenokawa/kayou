@@ -4,10 +4,6 @@
 
 namespace Config_Card
 {
-	//チップ設定
-	constexpr int tpi = 20;
-
-
 	//カードの設定
 
 	constexpr int ACE_RANK = 1;
@@ -29,12 +25,11 @@ namespace Config_Card
 	constexpr int DECK_SIZE = SUIT_COUNT * CARD_COUNT_PER_SUIT;
 
 	//マークの名前
-	inline constexpr std::array<const char*, SUIT_COUNT>
-		SUIT_NAME =
+	constexpr std::array<const char*, SUIT_COUNT> SUIT_NAME =
 	{
 		"ハート","ダイヤ","クラブ","スペード"
-	};
 
+	};
 	//ゲーム設定
 	constexpr int INITTAL_HAND_COUNT = 2;
 	constexpr int BLACKJACK_POINT = 21;
@@ -45,5 +40,8 @@ namespace Config_Card
 	//プレイヤーの入力
 	constexpr int CHOICE_HIT = 1;
 	constexpr int CHOICE_STAND = 0;
+
+	//チップの設定
+	constexpr int INITIAL_CHIPS = 20;
 
 }

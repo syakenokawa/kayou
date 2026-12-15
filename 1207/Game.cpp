@@ -11,37 +11,31 @@ void Game_Card::InitializeGame()
 	{
 		player.AddCard(deck.DrawCard());
 		dealer.AddCard(deck.DrawCard());
-
-
 	}
 
 	player.DisplayCards();
 	dealer.DisplayCards();
-	
 }
 
 void Game_Card::PlayerTurn()
 {
 	std::cout << "PLAYER TURN\n";
-	
+
 	while (true)
 	{
 		int total = player.GetTotalPoint();
-		int tpi;
+
 		if (total > Config_Card::BLACKJACK_POINT)
 		{
-			std::cout << "tpi" << std::endl;
 			std::cout << "Burst" << std::endl;
 			return;
 		}
 
 		std::cout << "カードを引きますか？(1:引く, 0:引かない): ";
 		std::cout << "入力:";
-		std::cout << "チップを1枚出します";
 		int choice;
-		
 		std::cin >> choice;
-		std::cin >> tpi;
+
 		if (std::cin.fail())
 		{
 			std::cin.clear();
@@ -126,15 +120,15 @@ void Game_Card::Juge()
 	}
 	else if (playerTotal > dealerTotal)
 	{
-		std::cout << "ブラックジャックなら2.5倍（小数点切り上げ）になって獲得" << std::endl;
+		std::cout << "プレイヤーの勝利です。" << std::endl;
 	}
 	else if (playerTotal < dealerTotal)
 	{
-		std::cout << "負けた場合（ブラックジャック負け）は賭けた分がなくなります" << std::endl;
+		std::cout << "ディーラーの勝利です。" << std::endl;
 	}
 	else
 	{
-		std::cout << "引き分けは、賭け分が獲得します" << std::endl;
+		std::cout << "引き分けです。" << std::endl;
 	}
 }
 
