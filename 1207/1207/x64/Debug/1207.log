@@ -1,0 +1,50 @@
+﻿  Card.cpp
+  ChipManager.cpp
+  Deck.cpp
+\ChipManager.cpp(1,1): error C1083: ソース ファイルを開けません。'ChipManager.cpp':No such file or directory
+  (ソース ファイル '/ChipManager.cpp' をコンパイルしています)
+  
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\memory(3666,35): error C2661: 'Card::Card': 2 個の引数を伴うオーバーロードされた関数はありません。
+  (ソース ファイル 'Deck.cpp' をコンパイルしています)
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\memory(3666,35):
+      引数リスト '(std::string, int)' を一致させようとしているとき
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\memory(3666,35):
+      テンプレートインスタンス化コンテキスト (最初に最も古いもの) は
+          C:\Users\student\Downloads\kayou\1207\Deck.cpp(48,34):
+          コンパイル対象の関数 テンプレート インスタンス化 'std::unique_ptr<Card,std::default_delete<Card>> std::make_unique<Card,std::string&,int&,0>(std::string &,int &)' のリファレンスを確認してください
+  
+  Delaer.cpp
+  Game.cpp
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\memory(3337,27): error C2027: 認識できない型 'Card' が使われています。
+  (ソース ファイル 'Game.cpp' をコンパイルしています)
+      C:\Users\student\Downloads\kayou\1207\Deck.h(4,7):
+      'Card' の宣言を確認してください
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\memory(3337,27):
+      テンプレートインスタンス化コンテキスト (最初に最も古いもの) は
+          C:\Users\student\Downloads\kayou\1207\Game.cpp(12,23):
+          コンパイル対象の クラス テンプレート インスタンス化 'std::unique_ptr<Card,std::default_delete<Card>>' のリファレンスを確認してください
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\memory(3381,92):
+          コンパイル対象の クラス テンプレート インスタンス化 'std::default_delete<Card>' のリファレンスを確認してください
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\memory(3336,23):
+          クラス テンプレート メンバー関数 'void std::default_delete<Card>::operator ()(_Ty *) noexcept const' のコンパイル中
+          with
+          [
+              _Ty=Card
+          ]
+              C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\memory(3456,33):
+              'std::unique_ptr<Card,std::default_delete<Card>>::~unique_ptr' の 'std::default_delete<Card>::operator ()' への最初の参照を参照してください
+              C:\Users\student\Downloads\kayou\1207\Game.cpp(12,17):
+              'Game_Card::InitializeGame' の 'std::unique_ptr<Card,std::default_delete<Card>>::~unique_ptr' への最初の参照を参照してください
+  
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\memory(3337,25): error C2338: static assertion failed: 'can't delete an incomplete type'
+  (ソース ファイル 'Game.cpp' をコンパイルしています)
+  
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\memory(3338,9): warning C4150: 'Card' 型を削除するため delete 演算子が呼び出されましたが、定義がありません。
+  (ソース ファイル 'Game.cpp' をコンパイルしています)
+      C:\Users\student\Downloads\kayou\1207\Deck.h(4,7):
+      'Card' の宣言を確認してください
+  
+  Main.cpp
+C:\Users\student\Downloads\kayou\1207\Main.cpp(1,10): error C1083: include ファイルを開けません。'ChipManager.h':No such file or directory
+  Player.cpp
+  コードを生成中...
